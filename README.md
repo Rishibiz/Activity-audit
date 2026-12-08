@@ -80,8 +80,7 @@ Versioning helps recover previous versions of objects after accidental deletion 
 
 **Screenshot:** Bucket Versioning
 
-<img width="1629" height="965" alt="AWS S3 Bucket Policy Console in Dark Mode-5" src="https://github.com/user-attachments/assets/23ebbe3c-be67-4f5b-b304-f9dba8536603" />
-
+<img width="1624" height="969" alt="AWS S3 Bucket Properties Dashboard-3" src="https://github.com/user-attachments/assets/bf5a50f4-a881-4cd7-b21e-8cf4a035700f" />
 
 
 
@@ -103,7 +102,8 @@ Versioning helps recover previous versions of objects after accidental deletion 
 Encryption protects stored data from unauthorized disclosure.
 
 **Screenshot:** Default Encryption
-<img width="1917" height="1136" alt="Screenshot 2026-12-02 083504" src="https://github.com/user-attachments/assets/91b9e27b-3c14-43cb-9443-2720b3525545" />
+<img width="1629" height="965" alt="AWS S3 Bucket Encryption Properties-4" src="https://github.com/user-attachments/assets/77ce9c76-c92f-4ca5-b82e-06c1c2ea2ea7" />
+
 
 ## Step 6: Check Bucket Policy
 
