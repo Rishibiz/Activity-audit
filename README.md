@@ -40,7 +40,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
    - Number and type of objects
 
 **Screenshot:** S3 Bucket Overview
-<img width="1917" height="1126" alt="Screenshot 2026-12-02 083047" src="https://github.com/user-attachments/assets/417ac0dc-5454-40a3-aa14-af186d80df8e" />
+<img width="1637" height="961" alt="AWS S3 Bucket Objects Dashboard-1" src="https://github.com/user-attachments/assets/50b65371-c7b0-4626-a119-c825b637298a" />
 
 
 
