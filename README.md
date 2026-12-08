@@ -80,7 +80,8 @@ Versioning helps recover previous versions of objects after accidental deletion 
 
 **Screenshot:** Bucket Versioning
 
-<img width="1629" height="965" alt="AWS S3 Bucket Encryption Properties-4" src="https://github.com/user-attachments/assets/0558f46a-9731-45e7-b611-2235c617214f" />
+<img width="1629" height="965" alt="AWS S3 Bucket Policy Console in Dark Mode-5" src="https://github.com/user-attachments/assets/23ebbe3c-be67-4f5b-b304-f9dba8536603" />
+
 
 
 
